@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrick Jhonatan Hernandez Blanco — Fullstack Developer</title>
+  <meta name="description" content="Portafolio personal de Patrick Jhonatan Hernandez Blanco, Fullstack Developer con más de 5 años de experiencia.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (e) {}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f9fafb' font-family='system-ui,sans-serif' font-size='26' font-weight='700'%3EPH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Inicio — Patrick Jhonatan Hernandez Blanco">
+        <span class="brand-mark" aria-hidden="true">PH</span>
+        <span class="brand-name">Patrick H.</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#enfoque">Enfoque</a>
+        <a href="#proyectos">Proyectos</a>
+      </nav>
+
+      <div class="header-controls">
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Selector de idioma (próximamente)"
+          title="Cambio de idioma próximamente"
+        >
+          <button type="button" class="lang-btn is-active" aria-pressed="true" disabled>ES</button>
+          <button type="button" class="lang-btn" aria-pressed="false" disabled>EN</button>
+        </div>
+
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Cambiar tema de color"
+          title="Cambiar tema de color"
+        >
+          <span class="theme-option theme-option--to-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="sr-only">Cambiar a tema oscuro</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2"/>
+              <path d="M12 20v2"/>
+              <path d="m4.93 4.93 1.41 1.41"/>
+              <path d="m17.66 17.66 1.41 1.41"/>
+              <path d="M2 12h2"/>
+              <path d="M20 12h2"/>
+              <path d="m6.34 17.66-1.41 1.41"/>
+              <path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <span class="sr-only">Cambiar a tema claro</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Fullstack Developer · +5 años de experiencia
+        </p>
+
+        <h1 class="hero-title">Patrick Jhonatan Hernandez Blanco</h1>
+
+        <p class="hero-subtitle">
+          Desarrollador de software con más de 5 años de experiencia creando soluciones web
+          como Fullstack Developer, cuidando tanto la experiencia de usuario como la solidez técnica.
+        </p>
+
+        <dl class="highlights" aria-label="Resumen profesional">
+          <div class="highlight-item">
+            <dt>Experiencia</dt>
+            <dd>+5 años</dd>
+          </div>
+          <div class="highlight-item">
+            <dt>Rol principal</dt>
+            <dd>Fullstack Developer</dd>
+          </div>
+          <div class="highlight-item">
+            <dt>Portafolio</dt>
+            <dd>En construcción</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">01 / Perfil</p>
+          <h2>Sobre mí</h2>
+        </div>
+
+        <div class="about-card reveal">
+          <p>
+            Soy <strong>Patrick Jhonatan Hernandez Blanco</strong>, desarrollador de software desde hace
+            más de 5 años con experiencia como <strong>Fullstack Developer</strong>.
+          </p>
+          <p>
+            Disfruto participar en todo el ciclo de vida de una aplicación web: desde la definición
+            de interfaces limpias y responsivas hasta el diseño de servicios, APIs y arquitectura
+            confiable en el servidor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="enfoque" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">02 / Especialidad</p>
+          <h2>Enfoque Fullstack</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="14" x="3" y="4" rx="2"/>
+                <path d="M8 20h8"/>
+                <path d="M12 18v2"/>
+              </svg>
+            </div>
+            <h3>Frontend</h3>
+            <p>
+              Construcción de interfaces rápidas, accesibles y adaptables a cualquier dispositivo,
+              con atención al detalle y experiencia de usuario.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="8" x="2" y="2" rx="2"/>
+                <rect width="20" height="8" x="2" y="14" rx="2"/>
+                <path d="M6 6h.01"/>
+                <path d="M6 18h.01"/>
+              </svg>
+            </div>
+            <h3>Backend</h3>
+            <p>
+              Desarrollo de lógica de negocio robusta, integración de servicios y diseño de APIs
+              claras, seguras y fáciles de evolucionar.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Desarrollo End-to-End</h3>
+            <p>
+              Visión integral del producto para conectar frontend y backend con código limpio,
+              buenas prácticas y foco en la mantenibilidad.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">03 / Trabajo</p>
+          <h2>Proyectos</h2>
+        </div>
+
+        <div class="projects-placeholder reveal">
+          <span class="placeholder-badge">Próximamente</span>
+          <h3>Sección en preparación</h3>
+          <p>
+            Próximamente compartiré aquí una selección de proyectos, casos técnicos y
+            experimentos de desarrollo.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Patrick Jhonatan Hernandez Blanco</p>
+      <p class="footer-note">Fullstack Developer</p>
+    </div>
+  </footer>
+</body>
+</html>
